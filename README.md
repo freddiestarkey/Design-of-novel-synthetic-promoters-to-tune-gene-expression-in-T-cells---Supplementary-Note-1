@@ -1,5 +1,7 @@
 # Design-of-novel-synthetic-promoters-to-tune-gene-expression-in-T-cells---Supplementary-Note-1
 
+[![DOI](https://zenodo.org/badge/1335822642.svg)](https://doi.org/10.5281/zenodo.22079493)
+
 Requirements: 
 Python
 Libraries (install through pip): 
